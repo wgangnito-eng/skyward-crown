@@ -1,0 +1,9 @@
+{
+  "appId": "app.skywardcrown.jeu",
+  "appName": "Skyward Crown",
+  "webDir": "www",
+  "backgroundColor": "#071321",
+  "android": {
+    "allowMixedContent": false
+  }
+}
